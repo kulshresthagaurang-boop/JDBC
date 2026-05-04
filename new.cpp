@@ -16,19 +16,7 @@ int main() {
         }
     }
     
-    else if(a>0){
-        if(a<18){
-            std::cout<<"underage";
-            
-        }
-        else{
-            std::cout<<"eligible";
-        }
-    }
     
-    else if(a<0){
-        std::cout<< "inavalid age";
-    }
     
     return 0;
     
