@@ -8,7 +8,7 @@ int main(){
 
     
     for (j=1;j<=4;j++){
-        cout <<"*";
+        cout << "*";
     }
 
     cout << endl;
